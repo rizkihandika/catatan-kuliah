@@ -1,19 +1,20 @@
 # Pemrograman Visual
 
 - **Kelas**: IF102
-- **SKS**:
+- **SKS**: 3
 - **Dosen**: Muhammad Ikhwani Saputra, S.Kom., M.Kom
 - **Jadwal**: Rabu 15:00–16:40 WIB
 - **LMS**: Edlink — class_id `2330544`
 
 ## Bobot nilai
-RPS belum tersedia di Edlink — tanyakan dosen / cek pengumuman.
+Sumber: RPS di `materi/` ([RPS Pemrograman Visual.docx](materi/RPS%20Pemrograman%20Visual.docx), [teks](arsip/teks-materi/RPS%20Pemrograman%20Visual.docx.md)).
 
 | Komponen | Bobot |
 |----------|-------|
-| Tugas    |       |
-| UTS      |       |
-| UAS      |       |
+| UAS | 30% |
+| UTS | 20% |
+| Tugas individu/kelompok | 20% |
+| Presensi | 30% |
 
 ## Tujuan pembelajaran (RPS)
 Mahasiswa mampu menggunakan IDE Visual Studio
@@ -59,7 +60,7 @@ Mahasiswa mampu mencetak output program
 ## Info dari forum & pengumuman dosen
 - Dosen (2026-11-22): absensi sesi 1 dan 4 yang sudah dipenuhi akan dicek ulang dalam 2 hari → pastikan kewajiban tiap sesi (buka materi/komentar) terpenuhi.
 - Materi pakai Visual Studio / VB.NET (Control, Event Handling, Dialogs: MessageBox, InputBox, validasi input).
-- Gagal diunduh (404 di server): `Pemograman Visual4.pptx`, `RPS Pemrograman Visual.docx`, `Pertemuan 1 Part 1/2- RPS Pemograman Visual.pptx` → buka langsung di Edlink kalau perlu.
+- File yang dulu gagal diunduh (`Pemograman Visual4.pptx`, `RPS Pemrograman Visual.docx`, `Pertemuan 1 Part 1/2- RPS Pemograman Visual.pptx`) sekarang sudah ada di `materi/`.
 
 ## Arsip Edlink (lengkap, dicek di browser 2026-11-28)
 - [Indeks arsip](arsip/README.md) — semua post per pertemuan (instruksi, tenggat, lampiran), tanpa komentar
@@ -67,4 +68,7 @@ Mahasiswa mampu mencetak output program
 - Belum ada video/rekaman; sesi 6 masih kosong di Edlink (dicek 2026-11-28).
 
 ## Referensi
--
+- udemy.com, *Learning VB.Net*, Infinite Skills, 2019.
+- R.H. Sianipar, *Pemrograman Visual Untuk Pemula*, Andi, 2017.
+- Budi Rahardjo, *Mudah Belajar Visual Basic.Net*, Informatika, 2015.
+- Uus Rusmawan, *Original Belajar VB.NET Secara Mandiri*, Elex Media Komputindo, 2016.

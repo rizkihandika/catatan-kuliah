@@ -1,19 +1,22 @@
 # ICT Literacy
 
 - **Kelas**: IF102
-- **SKS**:
+- **SKS**: 2
 - **Dosen**: Dr. Fauziah, S.Kom., M.M.S.I.
 - **Jadwal**: Rabu 13:00–14:40 WIB
 - **LMS**: Edlink — class_id `2331069`
 
 ## Bobot nilai
-RPS belum tersedia di Edlink — tanyakan dosen / cek pengumuman.
+Sumber: RPS di `materi/` ([RPS MKU - ICT Literacy.docx](materi/RPS%20MKU%20-%20ICT%20Literacy.docx), [teks](arsip/teks-materi/RPS%20MKU%20-%20ICT%20Literacy.docx.md)).
 
 | Komponen | Bobot |
 |----------|-------|
-| Tugas    |       |
-| UTS      |       |
-| UAS      |       |
+| UAS | 30% |
+| UTS | 30% |
+| Tugas 1 & 2 | 30% |
+| Sikap & perilaku | 10% |
+
+Tugas: minimal 2 (1 mandiri + 1 kelompok), 1× sebelum UTS dan 1× sebelum UAS. UTS minggu 8 (materi P1–P7), UAS minggu 16 (materi P9–P15).
 
 ## Tujuan pembelajaran (RPS)
 - Mampu memahami konsep ICT Literacy
@@ -58,7 +61,7 @@ RPS belum tersedia di Edlink — tanyakan dosen / cek pengumuman.
 ## Status Edlink (sync 2026-11-27)
 - **Progres**: 91% — materi 16/16, kuis 5/6, tugas 0/1
 - **Belum dibuka**: P06: Video Interaktif Sesi 6 belum ditonton (tonton sendiri di Edlink); Quiz Sesi 6 & Upload Tugas belum
-- **Materi lokal** (`materi/`, 12 file): .gitkeep, Analisis ICT di berbagai Sektor.pdf, Modul ICT Literacy_01_Pendahuluan ITC Literacy.pdf, Modul ICT Literacy_02_Penerapan TIK di Masyarakat.pdf, Modul ICT Literacy_03_Penerapan TIK di Berbagai Sektor.pdf, Modul ICT Literacy_04_Database dan ICT Literacy.pdf, Modul ICT Literacy_05_Data Warehouse dan Business Intelligence (9259370).pdf, Modul ICT Literacy_05_Data Warehouse dan Business Intelligence.pdf, Modul ICT Literacy_06_Internet dan World Wide Web.pdf, Sesi 1 - Pendahuluan ICT Literacy.pptx, Sesi 4 - Database dan ICT Literacy.pptx, Sesi 6 - Internet dan World Wide Web.pptx
+- **Materi lokal** (`materi/`, 13 file): .gitkeep, Analisis ICT di berbagai Sektor.pdf, Modul ICT Literacy_01_Pendahuluan ITC Literacy.pdf, Modul ICT Literacy_02_Penerapan TIK di Masyarakat.pdf, Modul ICT Literacy_03_Penerapan TIK di Berbagai Sektor.pdf, Modul ICT Literacy_04_Database dan ICT Literacy.pdf, Modul ICT Literacy_05_Data Warehouse dan Business Intelligence (9259370).pdf, Modul ICT Literacy_05_Data Warehouse dan Business Intelligence.pdf, Modul ICT Literacy_06_Internet dan World Wide Web.pdf, RPS MKU - ICT Literacy.docx, Sesi 1 - Pendahuluan ICT Literacy.pptx, Sesi 4 - Database dan ICT Literacy.pptx, Sesi 6 - Internet dan World Wide Web.pptx
 
 ## Info dari forum & pengumuman dosen
 - **Vicon Zoom hanya di pertemuan ganjil: 1, 3, 5, 7** (info 2026-11-27).
@@ -76,4 +79,7 @@ RPS belum tersedia di Edlink — tanyakan dosen / cek pengumuman.
 - [Pengumuman linimasa](arsip/pengumuman.md)
 
 ## Referensi
--
+- Wempen, Faithe. *Computing Fundamentals: Digital Literacy Edition*. Wiley, 2014.
+- Jones, R. H., & Hafner, C. A. *Understanding Digital Literacies: A Practical Introduction*. Routledge, 2012.
+- Lankshear, C., & Knobel, M. *Digital Literacies: Concepts, Policies, and Practices*. Peter Lang, 2008.
+- Situs: literasidigital.id (Kominfo), internetsehat.id, repositori.kemendikbud.go.id

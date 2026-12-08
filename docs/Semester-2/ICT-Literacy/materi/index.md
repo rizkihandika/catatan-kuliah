@@ -12,6 +12,7 @@ File asli dari dosen. Klik untuk membuka/unduh.
 | :material-file-pdf-box: | [Modul ICT Literacy_05_Data Warehouse dan Business Intelligence (9259370).pdf](Modul%20ICT%20Literacy_05_Data%20Warehouse%20dan%20Business%20Intelligence%20%289259370%29.pdf) | 155 KB |
 | :material-file-pdf-box: | [Modul ICT Literacy_05_Data Warehouse dan Business Intelligence.pdf](Modul%20ICT%20Literacy_05_Data%20Warehouse%20dan%20Business%20Intelligence.pdf) | 155 KB |
 | :material-file-pdf-box: | [Modul ICT Literacy_06_Internet dan World Wide Web.pdf](Modul%20ICT%20Literacy_06_Internet%20dan%20World%20Wide%20Web.pdf) | 166 KB |
+| :material-file-word: | [RPS MKU - ICT Literacy.docx](RPS%20MKU%20-%20ICT%20Literacy.docx) | 364 KB |
 | :material-file-powerpoint: | [Sesi 1 - Pendahuluan ICT Literacy.pptx](Sesi%201%20-%20Pendahuluan%20ICT%20Literacy.pptx) | 3.5 MB |
 | :material-file-powerpoint: | [Sesi 4 - Database dan ICT Literacy.pptx](Sesi%204%20-%20Database%20dan%20ICT%20Literacy.pptx) | 1.2 MB |
 | :material-file-powerpoint: | [Sesi 6 - Internet dan World Wide Web.pptx](Sesi%206%20-%20Internet%20dan%20World%20Wide%20Web.pptx) | 1.2 MB |

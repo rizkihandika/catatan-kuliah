@@ -31,4 +31,4 @@ Referensi:
 
 3. Lankshear, C., and Knobel, M. Digital Literacies: Concepts, Policies, and Practices. Peter Lang Publishing, Inc., 2008.
 
-Lampiran: RPS MKU - ICT Literacy .docx
+Lampiran: [RPS MKU - ICT Literacy.docx](../materi/RPS%20MKU%20-%20ICT%20Literacy.docx) · [teks lengkap](teks-materi/RPS%20MKU%20-%20ICT%20Literacy.docx.md)
